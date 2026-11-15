@@ -9,6 +9,7 @@ MSX turbo R 向けの自作ゲームを、Claude Code と一緒に作ってい�
 |---|---|---|
 | [COASTER HOME RUN](https://github.com/suzuki-black/CoasterHomeRunR) | 3D rail shooter in SCREEN 3 | SCREEN 3 の 3D レールシューター |
 | [SHIN ZERO NO HOUKOU](https://github.com/suzuki-black/ZeroNoHoukouR) | Vertical shoot-'em-up | 縦スクロールシューティング |
+| [CRITERION](https://github.com/suzuki-black/Criterion) | Horizontal shoot-'em-up | 横スクロールシューティング |
 | [SakiyamaBlast](https://github.com/suzuki-black/SakiyamaBlast) | MSX2 / turboR mining game | 常磐炭鉱の先山に捧げる採掘ゲーム |
 | [TurboGuild](https://github.com/suzuki-black/TurboGuild) | RPG in the style of 2011 feature-phone social games | 2011 年頃のガラケーソシャゲ風 RPG |
 
