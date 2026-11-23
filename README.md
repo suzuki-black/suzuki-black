@@ -7,6 +7,7 @@ MSX turbo R 向けの自作ゲームを、Claude Code と一緒に作ってい�
 
 | Game | What it is | 内容 |
 |---|---|---|
+| [PAPA ZERO](https://github.com/suzuki-black/PapaZeroR) | Cinematic cockpit-view 3D rail shooter | スターブレード風のコクピット視点 3D シューティング |
 | [COASTER HOME RUN](https://github.com/suzuki-black/CoasterHomeRunR) | 3D rail shooter in SCREEN 3 | SCREEN 3 の 3D レールシューター |
 | [SHIN ZERO NO HOUKOU](https://github.com/suzuki-black/ZeroNoHoukouR) | Vertical shoot-'em-up | 縦スクロールシューティング |
 | [CRITERION](https://github.com/suzuki-black/Criterion) | Horizontal shoot-'em-up | 横スクロールシューティング |
