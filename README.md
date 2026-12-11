@@ -7,6 +7,7 @@ MSX turbo R 向けの自作ゲームを、Claude Code と一緒に作ってい�
 
 | Game | What it is | 内容 |
 |---|---|---|
+| [SILVER STONE DROP](https://github.com/suzuki-black/SilverStoneDrop) | Falling-and-merging puzzle with silver stones | シルバーの石を落として合体させるパズル |
 | [PAPA ZERO](https://github.com/suzuki-black/PapaZeroR) | Cinematic cockpit-view 3D rail shooter | スターブレード風のコクピット視点 3D シューティング |
 | [COASTER HOME RUN](https://github.com/suzuki-black/CoasterHomeRunR) | 3D rail shooter in SCREEN 3 | SCREEN 3 の 3D レールシューター |
 | [SHIN ZERO NO HOUKOU](https://github.com/suzuki-black/ZeroNoHoukouR) | Vertical shoot-'em-up | 縦スクロールシューティング |
@@ -23,3 +24,4 @@ MSX turbo R 向けの自作ゲームを、Claude Code と一緒に作ってい�
 - [QrArtifactChronicle](https://github.com/suzuki-black/QrArtifactChronicle): turn any QR code into a relic of a civilization that never existed
 - [MenuBarDockX](https://github.com/suzuki-black/MenuBarDockX): bring hidden macOS menu bar icons back into view
 - [trpg-engine-core](https://github.com/suzuki-black/trpg-engine-core): a single-player text TRPG engine run by a local LLM
+- [PixelLens](https://github.com/suzuki-black/PixelLens): a lightweight, always-on-top color picker with a magnifier and Japanese color names
