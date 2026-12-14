@@ -7,6 +7,7 @@ MSX turbo R 向けの自作ゲームを、Claude Code と一緒に作ってい�
 
 | Game | What it is | 内容 |
 |---|---|---|
+| [LAST LOGIN](https://github.com/suzuki-black/LastLogin) | Network armchair-detective mystery set in a 1998 dial-up chat room | 1998 年のチャットが舞台のネットワーク安楽椅子探偵ミステリー |
 | [SILVER STONE DROP](https://github.com/suzuki-black/SilverStoneDrop) | Falling-and-merging puzzle with silver stones | シルバーの石を落として合体させるパズル |
 | [PAPA ZERO](https://github.com/suzuki-black/PapaZeroR) | Cinematic cockpit-view 3D rail shooter | スターブレード風のコクピット視点 3D シューティング |
 | [COASTER HOME RUN](https://github.com/suzuki-black/CoasterHomeRunR) | 3D rail shooter in SCREEN 3 | SCREEN 3 の 3D レールシューター |
